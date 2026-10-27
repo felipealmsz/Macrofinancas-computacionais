@@ -2,7 +2,7 @@
 Programa: pa_10_termos.m
 Descrição: Este programa imprime os 10 primeiros termos de uma PA
 cuja razão é informada pelo usuário.
-Autor: Luís Felipe Almeida de Souza
+Autor: Luís Felipe 
 Versão: 0.0.1
 %}
 

@@ -1,7 +1,7 @@
 %{
 Programa: quadrado_cinco_numeros.m
 Descrição: Este programa lê cinco números e imprime o quadrado de cada um.
-Autor: Luís Felipe Almeida de Souza
+Autor: Luís Felipe 
 Versão: 0.0.1
 %}
 

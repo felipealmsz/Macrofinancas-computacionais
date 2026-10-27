@@ -2,7 +2,7 @@
 Programa: pg.m
 Descrição: Este programa pergunta o primeiro e último termo para uma p.g e
 retorna o n-ésimo termo e a soma até o número termo.
-Autor:Luís Felipe Almeida de Souza
+Autor:Luís Felipe  
 Versão: 0.0.1
 %}
 

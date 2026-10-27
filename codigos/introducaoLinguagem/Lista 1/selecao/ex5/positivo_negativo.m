@@ -2,7 +2,7 @@
 Programa: positivo_negativo.m
 Descrição: Este programa lê um número e informa se ele é negativo,
 nulo ou positivo.
-Autor: Luís Felipe Almeida de Souza
+Autor: Luís Felipe  
 Versão: 0.0.1
 %}
 

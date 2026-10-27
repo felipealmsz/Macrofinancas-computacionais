@@ -2,7 +2,7 @@
 Programa: salario_ir.m
 Descrição: Este programa calcula o salário líquido de um empregado
 a partir das horas trabalhadas e aplica a alíquota de imposto de renda.
-Autor: Luís Felipe Almeida de Souza
+Autor: Luís Felipe  
 Versão: 0.0.1
 %}
 

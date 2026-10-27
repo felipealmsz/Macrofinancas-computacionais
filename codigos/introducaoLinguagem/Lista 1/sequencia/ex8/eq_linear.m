@@ -1,7 +1,7 @@
 %{
 Programa: eq_linear.m
 Descrição: Este programa a equação linear ax=b.
-Autor:Luís Felipe Almeida de Souza
+Autor:Luís Felipe  
 Versão: 0.0.1
 %}
 

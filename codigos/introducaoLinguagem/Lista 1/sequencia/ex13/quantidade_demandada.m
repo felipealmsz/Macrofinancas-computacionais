@@ -2,7 +2,7 @@
 Programa: quantidade_demandada.m
 Descrição: Este programa calcula a quantidade demandada de um bem
 a partir da renda do consumidor e do preço do bem.
-Autor: Luís Felipe Almeida de Souza
+Autor: Luís Felipe  
 Versão: 0.0.1
 %}
 

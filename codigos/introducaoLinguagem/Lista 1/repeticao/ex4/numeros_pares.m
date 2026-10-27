@@ -1,7 +1,7 @@
 %{
 Programa: numeros_pares.m
 Descrição: Este programa imprime todos os números pares entre 0 e 20.
-Autor: Luís Felipe Almeida de Souza
+Autor: Luís Felipe 
 Versão: 0.0.1
 %}
 

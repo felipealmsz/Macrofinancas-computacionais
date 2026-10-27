@@ -1,7 +1,7 @@
 %{
 Programa: media.m
 Descrição: Este programa calcula a média aritmética de quatro números.
-Autor: Luís Felipe Almeida de Souza
+Autor: Luís Felipe 
 Versão: 0.0.1
 %}
 

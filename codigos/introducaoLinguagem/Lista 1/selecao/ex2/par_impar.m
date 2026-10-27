@@ -2,7 +2,7 @@
 Programa: par_impar.m
 Descrição: Este programa verifica se um número é par ou ímpar.
 Números negativos ou não inteiros são considerados inválidos.
-Autor: Luís Felipe Almeida de Souza
+Autor: Luís Felipe 
 Versão: 0.0.1
 %}
 

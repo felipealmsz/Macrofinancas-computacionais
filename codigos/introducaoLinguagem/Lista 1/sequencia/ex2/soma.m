@@ -1,7 +1,7 @@
 %{
 Programa: soma.m
 Descrição: Este programa soma os números 2 e 3
-Autor:Luís Felipe Almeida de Souza
+Autor:Luís Felipe  
 Versão: 0.0.1
 %}
 

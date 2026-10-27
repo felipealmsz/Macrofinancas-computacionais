@@ -2,7 +2,7 @@
 Programa: idade_filme.m
 Descrição: Este programa lê o nome e a idade de uma pessoa e verifica
 se ela pode assistir ao filme.
-Autor: Luís Felipe Almeida de Souza
+Autor: Luís Felipe  
 Versão: 0.0.1
 %}
 
@@ -21,4 +21,7 @@ idade = input('Digite sua idade: ');
 % Processamento e saída de dados
 if idade < 18
 fprintf('%s não pode assistir a este filme.\n', nome);
+
+else
+fprintf('%s pode assistir a este filme.\n', nome);
 end

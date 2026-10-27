@@ -2,7 +2,7 @@
 Programa: cubo_raiz_cubica.m
 Descrição: Este programa lê 6 números e imprime o cubo e a
 raiz cúbica de cada um deles.
-Autor: Luís Felipe Almeida de Souza
+Autor: Luís Felipe 
 Versão: 0.0.1
 %}
 

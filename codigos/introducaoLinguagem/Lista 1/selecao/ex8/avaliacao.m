@@ -3,7 +3,7 @@ Programa: avaliacao.m
 Descrição: Este programa calcula a média final do aluno considerando
 a metodologia da disciplina.
 Caso a média seja inferior a 6, calcula a média após a recuperação.
-Autor: Luís Felipe Almeida de Souza
+Autor: Luís Felipe 
 Versão: 0.0.1
 %}
 

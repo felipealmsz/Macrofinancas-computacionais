@@ -3,7 +3,7 @@ Programa: validacao_numero.m
 Descrição: Este programa lê um número e imprime seu dobro se ele
 for menor que 10, sua metade se estiver entre 10 e 20,
 ou informa que o número não é válido.
-Autor: Luís Felipe Almeida de Souza
+Autor: Luís Felipe 
 Versão: 0.0.1
 %}
 

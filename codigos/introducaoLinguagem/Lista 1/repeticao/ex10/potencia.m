@@ -1,7 +1,7 @@
 %{
 Programa: potencia.m
 Descrição: Este programa lê dois números a e b e calcula a potência a^b.
-Autor: Luís Felipe Almeida de Souza
+Autor: Luís Felipe
 Versão: 0.0.1
 %}
 

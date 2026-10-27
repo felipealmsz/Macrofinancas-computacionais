@@ -2,7 +2,7 @@
 Programa: capital_sul.m
 Descrição: Este programa verifica se o texto informado pelo usuário
 é o nome de uma capital de um estado da Região Sul do Brasil.
-Autor: Luís Felipe Almeida de Souza
+Autor: Luís Felipe  
 Versão: 0.0.1
 %}
 

@@ -2,7 +2,7 @@
 Programa: ordem_crescente.m
 Descrição: Este programa lê três valores reais e os imprime
 na tela em ordem crescente.
-Autor: Luís Felipe Almeida de Souza
+Autor: Luís Felipe  
 Versão: 0.0.1
 %}
 

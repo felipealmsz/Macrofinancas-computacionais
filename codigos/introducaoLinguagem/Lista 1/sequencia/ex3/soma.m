@@ -1,7 +1,7 @@
 %{
 Programa: soma.m
 Descrição: Este programa solicita dois números e realiza a soma entre eles.
-Autor: Luís Felipe Almeida de Souza
+Autor: Luís Felipe  
 Versão: 0.0.1
 %}
 

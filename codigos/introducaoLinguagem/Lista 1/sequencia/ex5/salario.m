@@ -2,7 +2,7 @@
 Programa: salario.m
 Descrição: Este programa pergunta o número de horas trabalhadas e calcula o salario
 bruto, o valor descontado do imposto e o salário líquido.
-Autor:Luís Felipe Almeida de Souza
+Autor:Luís Felipe  
 Versão: 0.0.1
 %}
 

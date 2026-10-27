@@ -2,7 +2,7 @@
 Programa: valor_capitalizado.m
 Descrição: Este programa solita o valor de capital, o prazo de investimento, a
 taxa de juros e retorna o valor capitalizado. Formula é M=C(1+i)t
-Autor: Luís Felipe Almeida de Souza
+Autor: Luís Felipe  
 Versão: 0.0.1
 %}
 

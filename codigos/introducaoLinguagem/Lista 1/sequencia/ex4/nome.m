@@ -1,7 +1,7 @@
 %{
 Programa: nome.m
 Descrição: Este programa pergunta o nome do usuário imprime uma saudacão na tela.
-Autor:Luís Felipe Almeida de Souza
+Autor:Luís Felipe  
 Versão: 0.0.1
 %}
 

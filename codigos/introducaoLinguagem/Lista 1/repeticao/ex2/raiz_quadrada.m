@@ -2,7 +2,7 @@
 Programa: raiz_quadrada.m
 Descrição: Este programa calcula a raiz quadrada de um número
 utilizando o método iterativo.
-Autor: Luís Felipe Almeida de Souza
+Autor: Luís Felipe 
 Versão: 0.0.1
 %}
 

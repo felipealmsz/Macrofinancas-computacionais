@@ -2,7 +2,7 @@
 Programa: distancia_euclidiana.m
 Descrição: Este programa calcula a distância entre dois pontos
 utilizando a fórmula da distância euclidiana.
-Autor: Luís Felipe Almeida de Souza
+Autor: Luís Felipe  
 Versão: 0.0.1
 %}
 

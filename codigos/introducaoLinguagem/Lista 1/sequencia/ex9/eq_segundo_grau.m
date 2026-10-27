@@ -1,7 +1,7 @@
 %{
 Programa: eq_segundo_grau.m
 Descrição: Este programa resolve a equação do segundo grau ax^2+bx+c=0.
-Autor: Luís Felipe Almeida de Souza
+Autor: Luís Felipe  
 Versão: 0.0.1
 %}
 

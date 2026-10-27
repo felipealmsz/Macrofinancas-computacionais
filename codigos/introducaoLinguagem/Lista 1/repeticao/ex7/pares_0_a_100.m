@@ -1,7 +1,7 @@
 %{
 Programa: pares_0_a_100.m
 Descrição: Este programa imprime todos os números pares de 0 a 100.
-Autor: Luís Felipe Almeida de Souza
+Autor: Luís Felipe 
 Versão: 0.0.1
 %}
 

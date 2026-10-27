@@ -2,7 +2,7 @@
 Programa: retorno_esperado.m
 Descrição: Este programa calcula o retorno esperado de um ativo
 utilizando a fórmula E(Ri ) = Rf + βi .E [Rm − Rf ]
-Autor: Luís Felipe Almeida de Souza
+Autor: Luís Felipe  
 Versão: 0.0.1
 %}
 

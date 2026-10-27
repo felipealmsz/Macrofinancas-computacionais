@@ -2,7 +2,7 @@
 Programa: polinomio.m
 Descrição: Este programa calcula o valor de um polinômio de grau n
 a partir dos coeficientes informados pelo usuário.
-Autor: Luís Felipe Almeida de Souza
+Autor: Luís Felipe 
 Versão: 0.0.1
 %}
 

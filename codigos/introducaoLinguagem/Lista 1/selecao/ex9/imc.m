@@ -2,7 +2,7 @@
 Programa: imc.m
 Descrição: Este programa calcula o IMC de uma pessoa e classifica
 sua condição de acordo com a tabela fornecida.
-Autor: Luís Felipe Almeida de Souza
+Autor: Luís Felipe  
 Versão: 0.0.1
 %}
 

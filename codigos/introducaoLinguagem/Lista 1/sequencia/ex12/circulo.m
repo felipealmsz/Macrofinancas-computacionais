@@ -2,7 +2,7 @@
 Programa: circulo.m
 Descrição: Este programa calcula a área de um círculo e o comprimento
 da sua circunferência a partir do raio informado pelo usuário.
-Autor: Luís Felipe Almeida de Souza
+Autor: Luís Felipe  
 Versão: 0.0.1
 %}
 

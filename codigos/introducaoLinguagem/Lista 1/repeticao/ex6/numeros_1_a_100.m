@@ -1,7 +1,7 @@
 %{
 Programa: numeros_1_a_100.m
 Descrição: Este programa imprime na tela todos os números de 1 a 100.
-Autor: Luís Felipe Almeida de Souza
+Autor: Luís Felipe 
 Versão: 0.0.1
 %}
 
