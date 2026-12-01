@@ -14,6 +14,9 @@ def reader():
 
 print(reader())
 
+## ta gerando erro, pois aceita qualquer valor digitado, e não apenas os valores esperados, que são '+', '-', '*' e '/'.
+## usar o match ou if
+
 
 
 def writer():   
