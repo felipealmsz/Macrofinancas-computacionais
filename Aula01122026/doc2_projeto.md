@@ -23,7 +23,7 @@ função adição  (numero_1,numero_2
 ## Projeto de implementação
 
 ```python
-def adicao(numeros[0]:float,numeros[1]) --> float:
+def adicao(parcelas[0]:float,parcelas[1]) --> float:
   return numeros[0]+numeros[1]
 ```
 
