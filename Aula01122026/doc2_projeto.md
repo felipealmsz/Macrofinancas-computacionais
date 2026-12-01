@@ -1,0 +1,32 @@
+# Projeto de aplicação
+
+A aplicação utilizará o paradigma procedural e, em virtude dos requisitos de desempenho expostos na seção Lista de Requisitos Não Funcionais da [Especificação de Requisitos de Software](doc1_espReqSoft.md), que não exigige um desempenho, optamos pelo uso de uma linguagem que agiliza o desenvolvimento e facilita a manutenção do código, qual seja: Python.
+
+## Projeto de dados
+
+## Dados de entrada
+
+Lista de dois números do tipo float chamada parcelas
+
+### Dados de saída
+
+Um número de tipo float denominado **resultado**
+
+
+## Projeto de algoritmo
+função adição  (numero_1,numero_2
+  RF001 - O software lê dois números e calcula a adição
+
+  numero_1 + mu,ero_2
+  )
+
+## Projeto de implementação
+
+```python
+def adicao(numeros[0]:float,numeros[1]) --> float:
+  return numeros[0]+numeros[1]
+```
+
+## Projeto de arquitetura
+
+## Projeto de banco de dados
